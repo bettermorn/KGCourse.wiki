@@ -3,7 +3,10 @@
 2. 肖仰华等 知识图谱：概念与技术  电子工业出版社
 3. 王昊奋等 知识图谱：方法、实践与应用 电子工业出版社   
 4. 开放知识图谱 http://openkg.cn
-
+# 论文与代码
+## 知识推理
+1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
+2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
 # 应用案例
 1. 知识图谱白皮书2019    http://www.cesi.cn/images/editor/20190911/20190911094806634.pdf 有很多案例
 
