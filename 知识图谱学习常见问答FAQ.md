@@ -18,9 +18,13 @@
 ## 知识推理
 1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
-3. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
-4. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
-5. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
+3. [DPMPN](Dynamically Pruned Message Passing Networks for Large-Scale Knowledge Graph Reasoning)
+4. [ExpressGNN](https://paperswithcode.com/paper/efficient-probabilistic-logic-reasoning-with-1)
+5. [KagNet](https://paperswithcode.com/paper/kagnet-knowledge-aware-graph-networks-for)
+6. [PathRNN](https://paperswithcode.com/paper/chains-of-reasoning-over-entities-relations)
+7. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
+8. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
+9. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
 > * 注意：运行时 tensorflow < 2.0.0
 > * AMIE.ipynb
 > * ANALOGY.ipynb
