@@ -8,6 +8,7 @@
 ## 知识推理
 1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
+3. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
 ## 知识问答
 1. [CogQA](https://paperswithcode.com/paper/cognitive-graph-for-multi-hop-reading)
 # 应用案例
