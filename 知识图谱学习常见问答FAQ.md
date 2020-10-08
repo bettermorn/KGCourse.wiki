@@ -7,6 +7,8 @@
 ## 知识推理
 1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
+## 知识问答
+1. [CogQA](https://paperswithcode.com/paper/cognitive-graph-for-multi-hop-reading)
 # 应用案例
 1. 知识图谱白皮书2019    http://www.cesi.cn/images/editor/20190911/20190911094806634.pdf 有很多案例
 
