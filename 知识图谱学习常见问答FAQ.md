@@ -21,6 +21,7 @@
 3. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
 4. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
 5. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
+> * 注意：运行时 tensorflow < 2.0.0
 > * AMIE.ipynb
 > * ANALOGY.ipynb
 > * ComplEx.ipynb
