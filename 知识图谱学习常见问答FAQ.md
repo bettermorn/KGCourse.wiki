@@ -5,6 +5,11 @@
 4. 开放知识图谱 http://openkg.cn
 # 论文与代码
 参考网站 https://paperswithcode.com/
+## 知识获取
+### 命名实体识别
+1. [深度强化学习的命名实体识别 代码和应用](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
+### 关系抽取
+1. [中文关系抽取的论文信息和代码](https://github.com/zjunlp/deepke)
 ## 知识推理
 1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
