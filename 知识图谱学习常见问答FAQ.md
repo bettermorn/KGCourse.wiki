@@ -18,7 +18,7 @@
 ## 知识推理
 1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
-3. [DPMPN](Dynamically Pruned Message Passing Networks for Large-Scale Knowledge Graph Reasoning)
+3. [DPMPN](https://paperswithcode.com/paper/dynamically-pruned-message-passing-networks)
 4. [ExpressGNN](https://paperswithcode.com/paper/efficient-probabilistic-logic-reasoning-with-1)
 5. [KagNet](https://paperswithcode.com/paper/kagnet-knowledge-aware-graph-networks-for)
 6. [PathRNN](https://paperswithcode.com/paper/chains-of-reasoning-over-entities-relations)
