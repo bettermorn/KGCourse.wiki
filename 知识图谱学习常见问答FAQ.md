@@ -24,7 +24,10 @@
 6. [PathRNN](https://paperswithcode.com/paper/chains-of-reasoning-over-entities-relations)
 7. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
 8. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
-9. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
+9. [Meta Relational Learning for Few-Shot Link Prediction in Knowledge Graphs基于元学习的少样本知识图谱推理](https://github.com/AnselCmy/MetaR)
+10. [Relation Adversarial Network for Low Resource Knowledge Graph Completion基于对抗迁移学习的低资源知识图谱补全](https://paperswithcode.com/paper/relation-adversarial-network-for-low-resource)
+11. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
+12. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
 > * 注意：运行时 tensorflow < 2.0.0
 > * AMIE.ipynb
 > * ANALOGY.ipynb
