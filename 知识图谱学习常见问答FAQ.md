@@ -3,8 +3,18 @@
 2. 肖仰华等 知识图谱：概念与技术  电子工业出版社
 3. 王昊奋等 知识图谱：方法、实践与应用 电子工业出版社   
 4. 开放知识图谱 http://openkg.cn
+# 大规模知识图谱
+1. [YAGO](https://yago-knowledge.org/)
+2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
+3. [ArnetMiner 清华大学知识工程实验室构建的面向科技领域的知识图谱](https://www.aminer.org/)
 # 论文与代码
 参考网站 https://paperswithcode.com/
+## 知识表示
+1. [About Representation Learning of Knowledge Graphs with Hierarchical Types (IJCAI-2016)](https://www.ijcai.org/Proceedings/16/Papers/421.pdf)
+>* code: https://github.com/thunlp/TKRL
+2. [TransGCN:Coupling Transformation Assumptions with Graph Convolutional Networks for Link Prediction](https://arxiv.org/abs/1910.00702)
+>* code:?
+3. [Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
 ## 知识获取
 ### 命名实体识别
 1. [深度强化学习的命名实体识别 代码和应用](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
@@ -16,20 +26,25 @@
 ### 关系抽取
 1. [中文关系抽取的论文信息和代码](https://github.com/zjunlp/deepke)
 ## 知识推理
-1. [DeepPath论文和代码信息](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
-2. [MINERVA论文和代码信息](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
+1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
+2. [MINERVA](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
 3. [DPMPN](https://paperswithcode.com/paper/dynamically-pruned-message-passing-networks)
 4. [ExpressGNN](https://paperswithcode.com/paper/efficient-probabilistic-logic-reasoning-with-1)
 5. [KagNet](https://paperswithcode.com/paper/kagnet-knowledge-aware-graph-networks-for)
 6. [PathRNN](https://paperswithcode.com/paper/chains-of-reasoning-over-entities-relations)
-7. [PRA基于随机游走的路径排序算法论文和代码](https://github.com/noon99jaki/pra)
+7. [显性方法：PRA基于随机游走的路径排序算法](https://github.com/noon99jaki/pra)
 8. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
 9. [Meta Relational Learning for Few-Shot Link Prediction in Knowledge Graphs基于元学习的少样本知识图谱推理](https://github.com/AnselCmy/MetaR)
 10. [Relation Adversarial Network for Low Resource Knowledge Graph Completion基于对抗迁移学习的低资源知识图谱补全](https://paperswithcode.com/paper/relation-adversarial-network-for-low-resource)
 11. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
-12. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
+12. [CogKR Cognitive Knowledge Graph Reasoning for One-shot Relational Learning](https://paperswithcode.com/paper/cognitive-knowledge-graph-reasoning-for-one)
+13. [Learning Attention-based Embeddings for Relation Prediction in Knowledge Graphs](https://paperswithcode.com/paper/learning-attention-based-embeddings-for)
+14. [Probabilistic Logic Graph Attention Networks for Reasoning by Vardhan](https://dl.acm.org/doi/fullHtml/10.1145/3366424.3391265)
+>* code?
+15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
+1x. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
 > * 注意：运行时 tensorflow < 2.0.0
-> * AMIE.ipynb
+> * AMIE.ipynb （Association rules Mining under Incomplete Evidence） 关联规则挖掘算法
 > * ANALOGY.ipynb
 > * ComplEx.ipynb
 > * DistMult.ipynb
@@ -37,6 +52,8 @@
 ## 知识问答
 1. [HotpotQA](https://paperswithcode.com/paper/hotpotqa-a-dataset-for-diverse-explainable)  [HotpotQA Homepage](https://hotpotqa.github.io/) 
 2. [CogQA](https://paperswithcode.com/paper/cognitive-graph-for-multi-hop-reading)
+3. [KEQA](https://github.com/xhuang31/KEQA_WSDM19)
+>* 预测实体的嵌入，并从知识图谱嵌入中寻找附近的结果，结合了NLP中的预测模型与知识图谱嵌入，论文见 http://research.baidu.com/Public/uploads/5c1c9a58317b3.pdf
 # 应用案例
 1. 知识图谱白皮书2019    http://www.cesi.cn/images/editor/20190911/20190911094806634.pdf 有很多案例
 
