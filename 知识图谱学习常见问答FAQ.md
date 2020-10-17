@@ -42,7 +42,7 @@
 14. [Probabilistic Logic Graph Attention Networks for Reasoning by Vardhan](https://dl.acm.org/doi/fullHtml/10.1145/3366424.3391265)
 >* code?
 15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
-1x. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
+16. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
 > * 注意：运行时 tensorflow < 2.0.0
 > * AMIE.ipynb （Association rules Mining under Incomplete Evidence） 关联规则挖掘算法
 > * ANALOGY.ipynb
