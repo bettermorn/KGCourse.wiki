@@ -25,6 +25,23 @@
 4. [RLEL](https://paperswithcode.com/paper/joint-entity-linking-with-deep-reinforcement)
 ### 关系抽取
 1. [中文关系抽取的论文信息和代码](https://github.com/zjunlp/deepke)
+2. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
+3. [CGCN:Graph Convolution over Pruned Dependency Trees Improves Relation Extraction2018 ](https://paperswithcode.com/paper/graph-convolution-over-pruned-dependency)
+4. [Attention Guided Graph Convolutional Networks for Relation Extraction](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
+### 实体消歧
+1. [GNED：Graph neural entity disambiguation](https://www.sciencedirect.com/science/article/abs/pii/S0950705120300861)
+### 实体对齐
+1. [MuGNN多通道图神经网络模型](https://paperswithcode.com/paper/multi-channel-graph-neural-network-for-entity-1)
+2. [OAG: Toward Linking Large-scale Heterogeneous Entity Graphs](https://github.com/THUDM/OAG)
+3. []()
+### 链接预测
+1. [GMatching：One-Shot Relational Learning for Knowledge Graphs](https://paperswithcode.com/paper/one-shot-relational-learning-for-knowledge)
+2. [SACN：End-to-end Structure-Aware Convolutional Networks for Knowledge Base Completion](https://paperswithcode.com/paper/end-to-end-structure-aware-convolutional)
+>* [ConvE:度量语义的匹配程度](https://paperswithcode.com/paper/convolutional-2d-knowledge-graph-embeddings)
+4. [RGHAT：Relational Graph Neural Network with Hierarchical Attention for Knowledge Graph Completion](https://aaai.org/ojs/index.php/AAAI/article/view/6508)
+>* 第一层是关系级别的注意力，其灵感来自不同关系对某一实体的指示权重不同的直觉;
+>* 第二层是实体级别关注，使得模型能够突出同一关系下不同相邻实体的重要性。
+5. [G2SKGE:Graph2Seq: Fusion Embedding Learning for Knowledge Graph Completion](https://www.semanticscholar.org/paper/Graph2Seq%3A-Fusion-Embedding-Learning-for-Knowledge-Li-Zhang/978cd6533ea0fa4638a6a1ab56b5523c3426e8c8)
 ## 知识推理
 1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
@@ -36,14 +53,14 @@
 8. [TransE论文和代码](https://paperswithcode.com/paper/translating-embeddings-for-modeling-multi)
 9. [Meta Relational Learning for Few-Shot Link Prediction in Knowledge Graphs基于元学习的少样本知识图谱推理](https://github.com/AnselCmy/MetaR)
 10. [Relation Adversarial Network for Low Resource Knowledge Graph Completion基于对抗迁移学习的低资源知识图谱补全](https://paperswithcode.com/paper/relation-adversarial-network-for-low-resource)
-11. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
+
 12. [CogKR Cognitive Knowledge Graph Reasoning for One-shot Relational Learning](https://paperswithcode.com/paper/cognitive-knowledge-graph-reasoning-for-one)
 13. [Learning Attention-based Embeddings for Relation Prediction in Knowledge Graphs](https://paperswithcode.com/paper/learning-attention-based-embeddings-for)
 14. [Probabilistic Logic Graph Attention Networks for Reasoning by Vardhan](https://dl.acm.org/doi/fullHtml/10.1145/3366424.3391265)
 >* code?
 15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
-17. [Attention Guided Graph Convolutional Networks for Relation Extraction](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
+17. 
 18.
 19.
 20. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
