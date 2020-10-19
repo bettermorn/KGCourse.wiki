@@ -43,6 +43,7 @@
 >* 第二层是实体级别关注，使得模型能够突出同一关系下不同相邻实体的重要性。
 5. [G2SKGE:Graph2Seq: Fusion Embedding Learning for Knowledge Graph Completion](https://www.semanticscholar.org/paper/Graph2Seq%3A-Fusion-Embedding-Learning-for-Knowledge-Li-Zhang/978cd6533ea0fa4638a6a1ab56b5523c3426e8c8)
 >* [Graph2Seq: Graph to Sequence Learning with Attention-based Neural Networks](https://github.com/IBM/Graph2Seq)
+>* [Graph to sequence](https://paperswithcode.com/task/graph-to-sequence)
 ## 知识推理
 1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
