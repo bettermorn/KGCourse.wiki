@@ -43,7 +43,7 @@
 >* code?
 15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
-17.
+17. [Attention Guided Graph Convolutional Networks for Relation Extraction](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
 18.
 19.
 20. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
