@@ -3,6 +3,7 @@
 2. 肖仰华等 知识图谱：概念与技术  电子工业出版社
 3. 王昊奋等 知识图谱：方法、实践与应用 电子工业出版社   
 4. 开放知识图谱 http://openkg.cn
+5. [图神经网络](https://www.bilibili.com/video/BV1G54y1971S) 
 # 大规模知识图谱
 1. [YAGO](https://yago-knowledge.org/)
 2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
