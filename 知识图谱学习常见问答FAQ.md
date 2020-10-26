@@ -4,7 +4,7 @@
 3. 王昊奋等 知识图谱：方法、实践与应用 电子工业出版社   
 4. [开放知识图谱](http://openkg.cn) 
 5. [图神经网络基本概念：台大老师](https://www.bilibili.com/video/BV1G54y1971S) 
-6. [图神经网络模型学习教程](https://docs.dgl.ai/tutorials/models/index.html)[图神经网络动手练习](https://github.com/dglai/WWW20-Hands-on-Tutorial)
+6. [开源图神经网络框架DGL学习教程](https://docs.dgl.ai/tutorials/models/index.html)[      图神经网络动手练习](https://github.com/dglai/WWW20-Hands-on-Tutorial)
 # 大规模知识图谱
 1. [YAGO](https://yago-knowledge.org/)
 2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
