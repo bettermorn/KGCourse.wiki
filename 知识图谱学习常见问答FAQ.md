@@ -20,7 +20,7 @@
 3. [Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
 ## 知识获取
 ### 命名实体识别
-1. [深度强化学习的命名实体识别 代码和应用](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
+1. [深度强化学习的命名实体识别 代码和应用 Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
 ### 命名实体链接Entity Linking(EL)
 1. [DeepType 论文信息和代码](https://github.com/openai/deeptype)
 2. [NCEL论文和代码](https://paperswithcode.com/paper/neural-collective-entity-linking)
