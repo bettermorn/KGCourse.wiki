@@ -72,7 +72,7 @@
 >* pLogicNet：通过使用具有一阶逻辑的马尔可夫逻辑网络来定义所有可能的三元组的联合分布，可以使用变分EM算法对其进行有效地优化。在E步中，使用知识图嵌入模型来推断缺失的三元组，而在M步中，逻辑规则的权重将根据观察到的三元组和预测的三元组进行更新。
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
 >* 两层的聚合操作：先对同种关系的邻居进行单独聚合，对于每一种关系，也同时考虑了关系的正反方向，同时对于自身加入了自连接的关系，在将上述所有不同关系的邻居进行聚合之后，再进行一次总的聚合。一个典型的多关系图数据–知识图谱往往包含着大量的关系。为避免单层RGCN需要学习的参数量过大，不为每一种关系都设计一组权重，由于不同关系的节点数量是不一样的，对于一些不常见的关系而言，其权重参数对应的学习数据非常少，会导致过拟合。为了避免上述情况发生，RGCN提出了对Wr进行基分解（basic decomposition）的方案，共享的优化参数可以有效防止非常见关系数据上过拟合现象的出现。
-17. 
+17. [图神经网络的推理能力与四类推理任务的解决算法的对齐分析：What Can Neural Networks Reason About?](https://paperswithcode.com/paper/what-can-neural-networks-reason-about)
 18.
 19.
 20. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
