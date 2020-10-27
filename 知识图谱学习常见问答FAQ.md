@@ -27,7 +27,7 @@
 3. [Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning](https://paperswithcode.com/paper/neural-collective-entity-linking-based-on)
 4. [RLEL](https://paperswithcode.com/paper/joint-entity-linking-with-deep-reinforcement)
 ### 关系抽取
-1. [中文关系抽取的论文信息和代码](https://github.com/zjunlp/deepke)
+1. [中文关系抽取DeepKE：基于 Pytorch 的深度学习中文关系抽取处理套件](https://github.com/zjunlp/deepke)
 2. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
 3. [CGCN:Graph Convolution over Pruned Dependency Trees Improves Relation Extraction2018 ](https://paperswithcode.com/paper/graph-convolution-over-pruned-dependency)
 4. [Attention Guided Graph Convolutional Networks for Relation Extraction](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
