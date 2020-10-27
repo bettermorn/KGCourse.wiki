@@ -21,6 +21,7 @@
 ## 知识获取
 ### 命名实体识别
 1. [深度强化学习的命名实体识别 代码和应用 Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
+>* 大多数成功的信息提取系统都可以访问大量文档。 在这项工作中，我们探索了在缺乏训练数据量的领域中获取和合并外部证据以提高提取准确性的任务。 此过程需要发出搜索查询，从新来源中提取以及对提取值进行核对，然后重复进行直到收集到足够的证据为止。 我们使用强化学习框架来解决该问题，其中我们的模型将学习根据上下文信息选择最佳操作。 我们采用了深度Q网络，经过训练可以优化奖励功能，该功能可以反映提取的准确性，同时还要付出额外的努力。 我们在两个数据库中的实验-射击事件和食品掺假案例-表明我们的系统明显优于传统提取器和竞争性的元分类器基准。
 ### 命名实体链接Entity Linking(EL)
 1. [DeepType 论文信息和代码](https://github.com/openai/deeptype)
 2. [NCEL论文和代码](https://paperswithcode.com/paper/neural-collective-entity-linking)
