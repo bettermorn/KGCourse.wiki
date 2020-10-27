@@ -70,6 +70,7 @@
 15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
 >* pLogicNet：通过使用具有一阶逻辑的马尔可夫逻辑网络来定义所有可能的三元组的联合分布，可以使用变分EM算法对其进行有效地优化。在E步中，使用知识图嵌入模型来推断缺失的三元组，而在M步中，逻辑规则的权重将根据观察到的三元组和预测的三元组进行更新。
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
+>* 两层的聚合操作：先对同种关系的邻居进行单独聚合，对于每一种关系，也同时考虑了关系的正反方向，同时对于自身加入了自连接的关系，在将上述所有不同关系的邻居进行聚合之后，再进行一次总的聚合。
 17. 
 18.
 19.
