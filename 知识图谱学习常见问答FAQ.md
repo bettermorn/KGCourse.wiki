@@ -49,7 +49,8 @@
 >* [Graph to sequence](https://paperswithcode.com/task/graph-to-sequence)
 ## 知识推理
 1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
-2. [MINERVA](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
+2. [MINERVA：Meandering In Networks of Entities to Reach Verisimilar Answers](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
+对于比较复杂的数据库补全，由于需要遍历所有待验证的实体，因此导致遍历的数量非常多。如果把知识库的推理看成一个问答问题，将三元组（e1，r，e2）的验证问题转化为问题为（e1q，rq，?）、答案为e2q的问答，利用基于部分观察马尔可夫随机过程（Partially Observed Markov Decision Process）的强化学习模型，可在知识图谱中寻找答案，从而避免了大规模知识图谱的效率问题。
 3. [DPMPN](https://paperswithcode.com/paper/dynamically-pruned-message-passing-networks)
 4. [ExpressGNN](https://paperswithcode.com/paper/efficient-probabilistic-logic-reasoning-with-1)
 5. [KagNet](https://paperswithcode.com/paper/kagnet-knowledge-aware-graph-networks-for)
