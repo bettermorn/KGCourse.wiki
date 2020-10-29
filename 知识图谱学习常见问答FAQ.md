@@ -11,7 +11,8 @@
 2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
 3. [ArnetMiner 清华大学知识工程实验室构建的面向科技领域的知识图谱](https://www.aminer.org/)
 # 论文与代码
-参考网站 https://paperswithcode.com/
+## 理论基础
+图神经网络、强化学习、以及注意力机制、低资源条件的方法，可参考网站 https://paperswithcode.com/
 ## 知识表示
 1. [About Representation Learning of Knowledge Graphs with Hierarchical Types (IJCAI-2016)](https://www.ijcai.org/Proceedings/16/Papers/421.pdf)
 >* code: https://github.com/thunlp/TKRL
