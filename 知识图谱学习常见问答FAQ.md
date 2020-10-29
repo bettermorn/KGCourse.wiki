@@ -31,7 +31,8 @@
 1. [中文关系抽取DeepKE：基于 Pytorch 的深度学习中文关系抽取处理套件](https://github.com/zjunlp/deepke)
 2. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
 3. [CGCN:Graph Convolution over Pruned Dependency Trees Improves Relation Extraction2018 ](https://paperswithcode.com/paper/graph-convolution-over-pruned-dependency)
-4. [Attention Guided Graph Convolutional Networks for Relation Extraction](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
+4. [Attention Guided Graph Convolutional Networks for Relation Extraction 基于注意力的图卷积网络](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
+>* 在句子的依赖树上使用GCN 模型，但采用了多头注意力机制以一种软加权的方式对边(依赖关系)进行选择。
 ### 实体消歧
 1. [GNED：Graph neural entity disambiguation](https://www.sciencedirect.com/science/article/abs/pii/S0950705120300861)
 ### 实体对齐
