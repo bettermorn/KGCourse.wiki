@@ -70,6 +70,9 @@
 >* code? 
 >* pGAT：在提出的模型中，使用变分EM算法优化了由马尔可夫逻辑网络（MLN）定义的所有可能的三元组的联合分布，这有助于有效地结合一阶逻辑和图注意力网络。
 来自论文：“我们通过变分EM算法将Markov逻辑网络和图注意力神经网络相结合，从而充分利用了两者的优势。 在E步骤中，我们使用图注意力神经网络嵌入来推断未观察到的三元组。 在M步骤中，基于观察到的三元组和从上述嵌入获得的推断三元组来更新马尔可夫逻辑网络的规则的权重。 我们提出的概率图注意力网络（pGAT）在用于链接预测的FB15K-237 [8]和WN18RR [23]数据集上，在当前最先进的基准上产生竞争性结果。 我们的贡献在于提出pGAT，并为将来的研究建立可比较的牢固基准。”
+>* 马尔可夫逻辑网络（MLN）是在有限域中组合概率和一阶逻辑的简单方法。 MLN是通过将权重附加到一阶知识库中的公式（或子句）而获得的，并且可以视为构建普通Markov网络的模板。 KB中公式的每种可能的基础都会在构造的网络中产生一个功能。 通过将回答查询所需的最小网络子集接地并在其上运行Gibbs采样器来进行推理。
+子网，其初始状态由MaxWalkSat找到。 通过使用L-BFGS算法优化伪似然度量来学习权重，并使用CLAUDIEN系统学习从句。 在大学范围内对真实数据和知识进行的实证测试说明了MLN的前景。 MLN中用于学习和推理的源代码可从以下网站获得：
+http://alchemy.cs.washington.edu/。
 15. [Probabilistic Logic Neural Networks for Reasoning](https://paperswithcode.com/paper/probabilistic-logic-neural-networks-for)
 >* pLogicNet：通过使用具有一阶逻辑的马尔可夫逻辑网络来定义所有可能的三元组的联合分布，可以使用变分EM算法对其进行有效地优化。在E步中，使用知识图嵌入模型来推断缺失的三元组，而在M步中，逻辑规则的权重将根据观察到的三元组和预测的三元组进行更新。
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
