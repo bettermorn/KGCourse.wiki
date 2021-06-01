@@ -1,12 +1,11 @@
-{|
-|+ The table's caption
+{| class="wikitable"
+|+ Caption text
 |-
-|Cell 1 || Cell 2 || Cell 3
+! Header text !! Header text !! Header text
 |-
-|Cell A
-|Cell B
-|Cell C
+| Example || Example || Example
 |-
-|Cell x
-|Cell y||Cell z
+| Example || Example || Example
+|-
+| Example || Example || Example
 |}
