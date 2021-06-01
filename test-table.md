@@ -1,0 +1,12 @@
+{|
+|+ The table's caption
+|-
+|Cell 1 || Cell 2 || Cell 3
+|-
+|Cell A
+|Cell B
+|Cell C
+|-
+|Cell x
+|Cell y||Cell z
+|}
