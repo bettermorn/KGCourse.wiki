@@ -1,5 +1,5 @@
 # 学习资源
-1. [知识图谱白皮书2019](http://www.cesi.cn/images/editor/20190911/20190911094806634.pdf) 
+1. [知识图谱白皮书2019](http://www.cesi.cn/images/editor/20190911/20190911094806634.pdf) 电标院主编
 2. 肖仰华等 知识图谱：概念与技术  电子工业出版社
 3. 王昊奋等 知识图谱：方法、实践与应用 电子工业出版社   
 4. [开放知识图谱](http://openkg.cn) 
@@ -7,6 +7,7 @@
 6. [开源图神经网络框架DGL学习教程](https://docs.dgl.ai/tutorials/models/index.html)[      图神经网络动手练习](https://github.com/dglai/WWW20-Hands-on-Tutorial)
 7. [《深入浅出图神经网络：GNN原理解析》配套代码](https://github.com/FighterLYL/GraphNeuralNetwork)
 8. [浙大陈华钧教授在线课程](https://coursehome.zhihuishu.com/courseHome/1000002585) 配套书籍 陈华钧. 知识图谱导论. 
+9. 认知智能时代：知识图谱实践案例集（速读版）2021年1月 电标院主编  https://mp.weixin.qq.com/s/KJ9I5gcm1ChN2AT6HUIXyw
 # 大规模知识图谱
 1. [YAGO](https://yago-knowledge.org/)
 2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
