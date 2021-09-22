@@ -31,11 +31,26 @@
 3. [Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning](https://paperswithcode.com/paper/neural-collective-entity-linking-based-on)
 4. [RLEL](https://paperswithcode.com/paper/joint-entity-linking-with-deep-reinforcement)
 ### 关系抽取
-0. 基于已有的关系类型、经过标注后的关系数据（包括句子、头实体、尾实体、关系）建立的模型 ，判断（句子、头实体、尾实体）中头实体和尾实体的关系。
+0. 基于已有的关系类型、经过标注后的关系数据（包括句子、头实体、尾实体、关系）建立的模型 ，判断（句子、头实体、尾实体）中头实体和尾实体的关系。模型评价指标类似于分类，包括A，P，R，F1  ![模型评价指标](https://github.com/bettermorn/KGCourse/blob/master/Doc/Img/confusionmatrixprf1.png)
 1. [中文关系抽取DeepKE：基于 Pytorch 的深度学习中文关系抽取处理套件](https://github.com/zjunlp/deepke)
 注：PCNN 预处理时，需要按照 head tail 的位置，将句子分为三段，做 piece wise max pooling。如果句子本身无法分为三段，就无法用统一的预处理方式处理句子。
 比如句子为：杭州西湖，不管怎么分隔都不能分隔为三段。原文分隔三段的方式为：[...head, ..., tail....]，当然也可以分隔为：[..., head...tail, ....]，或者 [...head, ...tail, ....] 或者 [..., head..., tail...] 等。具体效果没多少区别。参考 https://github.com/mrbulb/ONEPIECE-KG/tree/master/deepke-master#readme
-2. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取](https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
+模型的输入表示为：
+```
+{'word': tensor([[11, 47,  8, 48, 14, 40, 49,  8, 50, 20, 51,  3, 11, 52, 53, 54, 55, 14,
+         56, 57, 18],
+        [39, 40, 41, 42, 43, 44, 45, 46, 18,  0,  0,  0,  0,  0,  0,  0,  0,  0,
+          0,  0,  0]]), 'lens': tensor([21,  9]), 'head_pos': tensor([[20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
+         38, 39, 40],
+        [21, 22, 23, 24, 25, 26, 27, 28, 29,  0,  0,  0,  0,  0,  0,  0,  0,  0,
+          0,  0,  0]]), 'tail_pos': tensor([[ 8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,
+         26, 27, 28],
+        [19, 20, 21, 22, 23, 24, 25, 26, 27,  0,  0,  0,  0,  0,  0,  0,  0,  0,
+          0,  0,  0]]), 'pcnn_mask': tensor([[1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3],
+        [1, 2, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]])}
+```
+2. [Long-tail Relation Extraction via Knowledge Graph Embeddings and Graph Convolution Networks基于图神经网络的长尾关系抽取]
+(https://paperswithcode.com/paper/long-tail-relation-extraction-via-knowledge)
 3. [CGCN:Graph Convolution over Pruned Dependency Trees Improves Relation Extraction2018 ](https://paperswithcode.com/paper/graph-convolution-over-pruned-dependency)
 4. [Attention Guided Graph Convolutional Networks for Relation Extraction 基于注意力的图卷积网络](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
 >* 在句子的依赖树上使用GCN 模型，但采用了多头注意力机制以一种软加权的方式对边(依赖关系)进行选择。
