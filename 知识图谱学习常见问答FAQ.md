@@ -71,6 +71,9 @@
 >* [Graph2Seq: Graph to Sequence Learning with Attention-based Neural Networks](https://github.com/IBM/Graph2Seq)
 >* [Graph to sequence](https://paperswithcode.com/task/graph-to-sequence)
 ## 知识推理
+
+如果将知识图谱看作有向图的拓扑结构，可通过随机游走来获取最优的推理路径；如果将知识图谱看作决策过程状态的一部分，可通过强化学习来获得状态转移模型；将知识图谱的推理看作序列生成的过程，可利用神经元网络对关系路径进行模拟。基于神经网络的推理具备更好的推理能力、学习能力和泛化能力，但神经网络结果不可预测和解析。基于神经-符号整合的推理将符号系统的透明性和推理能力与人工神经网络的健壮性和学习能力结合在一起. 图神经网络具备较好的推理能力。Xu等人在论文What Can Neural Networks Reason About?[C]//ICLR, 2020.通过引入算法对齐（algorithmic align-ment）策略，对齐分析了图神经网络与上述四类推理任务的解决算法，从理论上证明图神经网络模型的推理能力。瓦德翰（Vardhan）等人结合马尔可夫逻辑网一阶逻辑和图注意力神经网络的各自优势，提出了概率逻辑图注意网络（pGAT）进行推理。参考HARSHA VARDHAN L V, JIA G, and KOK S. 2020. Prob-abilistic Logic Graph Attention Networks for Reason-ing. In Companion Proceedings of the Web Conference 2020 (WWW '20 Companion), April 20–24, 2020, Tai-pei, Taiwan. ACM, New York, NY, USA 5 Pag-es. https://doi.org/10.1145/3366424.3391265
+
 1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA：Meandering In Networks of Entities to Reach Verisimilar Answers](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
 对于比较复杂的数据库补全，由于需要遍历所有待验证的实体，因此导致遍历的数量非常多。如果把知识库的推理看成一个问答问题，将三元组（e1，r，e2）的验证问题转化为问题为（e1q，rq，?）、答案为e2q的问答，利用基于部分观察马尔可夫随机过程（Partially Observed Markov Decision Process）的强化学习模型，可在知识图谱中寻找答案，从而避免了大规模知识图谱的效率问题。为了解决部分观察马尔可夫决策过程的问题，设计了一个历史依赖的智能体策略模型。通过训练决策网络得到决策模型，可以直接用该模型进行知识推理，即从给定的节点和关系出发，逐步对走过的路径进行编码决策，直到到达答案节点。在策略网络中充分考虑了推理的历史信息，不仅可以进行未知答案的推理，而且可以在知识验证中取得更好的性能。
