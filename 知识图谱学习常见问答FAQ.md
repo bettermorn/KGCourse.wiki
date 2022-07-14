@@ -91,7 +91,7 @@ SCHLICHTKRULL M, KIPF T N, BLOEM P, Van Den Berg R, TITOV I, WELLING M. Modeling
 1. [隐性方法：DeepPath](https://paperswithcode.com/paper/deeppath-a-reinforcement-learning-method-for)
 2. [MINERVA：Meandering In Networks of Entities to Reach Verisimilar Answers](https://paperswithcode.com/paper/go-for-a-walk-and-arrive-at-the-answer)
 对于比较复杂的数据库补全，由于需要遍历所有待验证的实体，因此导致遍历的数量非常多。如果把知识库的推理看成一个问答问题，将三元组（e1，r，e2）的验证问题转化为问题为（e1q，rq，?）、答案为e2q的问答，利用基于部分观察马尔可夫随机过程（Partially Observed Markov Decision Process）的强化学习模型，可在知识图谱中寻找答案，从而避免了大规模知识图谱的效率问题。为了解决部分观察马尔可夫决策过程的问题，设计了一个历史依赖的智能体策略模型。通过训练决策网络得到决策模型，可以直接用该模型进行知识推理，即从给定的节点和关系出发，逐步对走过的路径进行编码决策，直到到达答案节点。在策略网络中充分考虑了推理的历史信息，不仅可以进行未知答案的推理，而且可以在知识验证中取得更好的性能。
-
+>* 代码：https://github.com/shehzaadzd/MINERVA
 3. [DPMPN](https://paperswithcode.com/paper/dynamically-pruned-message-passing-networks)
 4. [ExpressGNN](https://paperswithcode.com/paper/efficient-probabilistic-logic-reasoning-with-1)
 5. [KagNet](https://paperswithcode.com/paper/kagnet-knowledge-aware-graph-networks-for)
