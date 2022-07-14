@@ -31,7 +31,10 @@
 3. [Neural Collective Entity Linking Based on Recurrent Random Walk Network Learning](https://paperswithcode.com/paper/neural-collective-entity-linking-based-on)
 4. [RLEL](https://paperswithcode.com/paper/joint-entity-linking-with-deep-reinforcement)
 ### 关系抽取
-0. 基于已有的关系类型、经过标注后的关系数据（包括句子、头实体、尾实体、关系）建立的模型 ，判断（句子、头实体、尾实体）中头实体和尾实体的关系。模型评价指标类似于分类，包括A，P，R，F1  ![模型评价指标](https://github.com/bettermorn/KGCourse/blob/master/Doc/Img/confusionmatrixprf1.png)
+0. 基于已有的关系类型、经过标注后的关系数据（包括句子、头实体、尾实体、关系）建立的模型 ，判断（句子、头实体、尾实体）中头实体和尾实体的关系。
+最新的使用Transformer模型的大规模预训练模型,如BERT(Bidirectional Encoder Representations from Transformers)在实体识别等任务上取得了更佳的性能。同时，远程监督学习可以解决语料难以获取的问题，从而提高知识获取能力。远程监督基于这样的假设：如果两个实体在已知知识库中存在，并且两者有相对应的某种关系，那么当这两个实体在其他非结构化文本中存在的时候也能够表达这种关系。远程监督关系抽取是通过将大规模非结构化文本中的语料与知识库对齐，给外部非结构化文本中的句子标注某种关系标签，相当于自动语料标注，从而获取大量训练数据供模型训练。远程监督关系抽取的工作可以分为训练和测试两阶段，其中后期以及目前的发展都集中在神经网络提取特征信息结合多实例学习思想。 
+
+模型评价指标类似于分类，包括A，P，R，F1  ![模型评价指标](https://github.com/bettermorn/KGCourse/blob/master/Doc/Img/confusionmatrixprf1.png)
 1. [中文关系抽取DeepKE：基于 Pytorch 的深度学习中文关系抽取处理套件](https://github.com/zjunlp/deepke)
 注：PCNN 预处理时，需要按照 head tail 的位置，将句子分为三段，做 piece wise max pooling。如果句子本身无法分为三段，就无法用统一的预处理方式处理句子。
 比如句子为：杭州西湖，不管怎么分隔都不能分隔为三段。原文分隔三段的方式为：[...head, ..., tail....]，当然也可以分隔为：[..., head...tail, ....]，或者 [...head, ...tail, ....] 或者 [..., head..., tail...] 等。具体效果没多少区别。参考 https://github.com/mrbulb/ONEPIECE-KG/tree/master/deepke-master#readme
@@ -54,6 +57,9 @@
 3. [CGCN:Graph Convolution over Pruned Dependency Trees Improves Relation Extraction2018 ](https://paperswithcode.com/paper/graph-convolution-over-pruned-dependency)
 4. [Attention Guided Graph Convolutional Networks for Relation Extraction 基于注意力的图卷积网络](https://paperswithcode.com/paper/attention-guided-graph-convolutional-networks)
 >* 在句子的依赖树上使用GCN 模型，但采用了多头注意力机制以一种软加权的方式对边(依赖关系)进行选择。
+5. 关系层次注意力机制(hierarchical attention , HATT)：大多数关系抽取方法中，没有考虑到关系之间的语义关联和关系中带有层级结构的特点，并且没有仔细考虑关系的长尾分布，易出现关系数量多的准确率高，关系数量极少的准确率堪忧的问题。针对上面的问题，提出了在关系层次上逐层为包含同一实体对的实例进行权重计算，即使用层次化注意力机制来做具有层级的关系抽取问题。层次注意力机制可以在不同的层次上提供不同粒度的信息选择与噪声处理能力，其中，底层的注意力计算捕捉特定化的关系特征，顶层注意力计算提供粗粒度的实例选择能力，捕捉关系间的关联信息。由于顶层注意力覆盖多种关系，有更充足的训练数据，其能够改善长尾分布的关系抽取。
+>* 代码：https://github.com/thunlp/HNRE
+
 ### 实体消歧
 1. [GNED：Graph neural entity disambiguation](https://www.sciencedirect.com/science/article/abs/pii/S0950705120300861)
 ### 实体对齐
