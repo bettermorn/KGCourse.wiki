@@ -21,6 +21,14 @@
 2. [TransGCN:Coupling Transformation Assumptions with Graph Convolutional Networks for Link Prediction](https://arxiv.org/abs/1910.00702)
 >* code:?
 3. [Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
+4. 关系图卷积神经网络  Relational Graph Convolutional Network, R-GCN 
+SCHLICHTKRULL M, KIPF T N, BLOEM P, Van Den Berg R, TITOV I, WELLING M. Modeling relational data with graph convolutional networks[C]//Proceedings of the European Semantic Web Conference. Cham, Switzerland: Springer Cham,2018: 593-607. 
+>* 编码器encoder：嵌入语义，编码器包括CNN，PCNN，LSTM等
+>* 层次注意力机制： 综合利用不同层次上不同粒度的注意力特性
+>* 文档：https://docs.dgl.ai/en/0.4.x/tutorials/models/1_gnn/4_rgcn.html 
+>* 代码：https://github.com/dmlc/dgl/tree/master/examples/pytorch/rgcn
+
+
 ## 知识获取
 ### 命名实体识别
 1. [深度强化学习的命名实体识别 代码和应用 Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning](https://paperswithcode.com/paper/improving-information-extraction-by-acquiring)
