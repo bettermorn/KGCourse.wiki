@@ -8,6 +8,7 @@
 7. [《深入浅出图神经网络：GNN原理解析》配套代码](https://github.com/FighterLYL/GraphNeuralNetwork)
 8. [浙大陈华钧教授在线课程](https://coursehome.zhihuishu.com/courseHome/1000002585) 配套书籍 陈华钧. 知识图谱导论. 
 9. 认知智能时代：知识图谱实践案例集（速读版）2021年1月 电标院主编  https://mp.weixin.qq.com/s/KJ9I5gcm1ChN2AT6HUIXyw
+10. 2023年7月26日，为推进知识图谱与大模型在企业级的落地应用，分析知识图谱与大模型融合技术路径，《知识图谱与大模型融合实践研究报告》（2023年版）于第三届知识图谱产业发展论坛暨知识图谱与大模型融合研讨会正式发布。https://mp.weixin.qq.com/s/5oQHqiow79g90hjEuGbyvw https://www.jianguoyun.com/p/DbntH_wQ5-ycChiuy5QFIAA (访问密码 : 1iyiqk)[《知识图谱与大模型融合实践研究报告》（2023年版）](https://github.com/bettermorn/KGCourse/blob/master/Doc/6%E3%80%81%E3%80%8A%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%9E%8D%E5%90%88%E5%AE%9E%E8%B7%B5%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A%E3%80%8B-%E5%8F%91%E5%B8%83%E7%A8%BF-2023%E5%B9%B48%E6%9C%88.pdf)
 # 大规模知识图谱
 1. [YAGO](https://yago-knowledge.org/)
 2. [NELL Never ending language learning知识自动学习](http://rtw.ml.cmu.edu/rtw/)
