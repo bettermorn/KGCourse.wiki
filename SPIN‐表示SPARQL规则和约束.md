@@ -11,7 +11,7 @@ https://spinrdf.org/images/spin-overview.png![SPIN Architect](https://spinrdf.or
 更新（2017 年 7 月）： 在进一步探索 SPIN 之前，您可能需要阅读《从 SPIN 到 SHACL》。
 ## SHACL
 
-* https://book.validatingrdf.com/bookHtml011.html
+* https://book.validatingrdf.com/bookHtml011.html code:https://github.com/labra/validatingRDFBookExamples
 * http://book.validatingrdf.com/
 https://www.ida.liu.se/~robke04/SHACLTutorial/Introduction%20to%20SHACL.pdf
 
