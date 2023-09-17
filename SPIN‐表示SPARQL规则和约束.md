@@ -28,3 +28,8 @@ SPIN 提供了一种使用封闭世界语义进行约束检查的方法，当当
 SPIN 结合了面向对象语言、查询语言和基于规则系统的概念，用于描述数据网络上的对象行为。SPIN 的关键理念之一是将类定义与 SPARQL 查询联系起来，以捕捉规则和约束，从而正式确定这些类的预期行为。为此，SPIN 定义了一个轻量级的 RDF 属性集合。
 
 最后，SPIN 还支持通过一个透明、网络友好的框架来定义新的 SPARQL 函数。
+
+# Examples
+* Example file: http://topbraid.org/examples/spinsquare.ttl 
+* Open Source API: http://topbraid.org/spin/api/
+* https://github.com/spinrdf/spinrdf
