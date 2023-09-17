@@ -8,12 +8,15 @@ SPIN是万维网联盟（W3C）成员提交的文件，已成为在语义网模�
 https://spinrdf.org/images/spin-overview.png![SPIN Architect](https://spinrdf.org/images/spin-overview.png)
 
 
-更新（2017 年 7 月）： 在进一步探索 SPIN 之前，您可能需要阅读《从 SPIN 到 SHACL》。
+更新（2017 年 7 月）： 在进一步探索 SPIN 之前，您可能需要阅读《从 SPIN 到 SHACL》。 https://spinrdf.org/spin-shacl.html
 ## SHACL
 
 * https://book.validatingrdf.com/bookHtml011.html code:https://github.com/labra/validatingRDFBookExamples
 * http://book.validatingrdf.com/
-https://www.ida.liu.se/~robke04/SHACLTutorial/Introduction%20to%20SHACL.pdf
+* https://www.ida.liu.se/~robke04/SHACLTutorial/Introduction%20to%20SHACL.pdf
+* SHACL Online Editor https://www.ida.liu.se/~robke04/SHACLTutorial/
+* https://www.academia.edu/79701160/ShEx_and_SHACL_compared
+* https://www.slideshare.net/jelabra/shacl-by-example
 
 # SPIN 的作用
 SPIN 是表示各种业务规则的一种方法。
