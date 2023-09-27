@@ -31,7 +31,7 @@ JavaScript 支持（SPINx）（spinx:javaScriptCode 用户定义的 JavaScript �
 SPARQL 查询的 RDF 语法（sp:Select、sp:Filter 等 仅限于文本字符串和前缀（sh:select、sh:prefixes 等）
 # SPARQL 中的限制条件
 在 SPIN 中，约束是使用 spin:constraint 属性附加到类上的。该属性的值可以是 SPARQL 查询，也可以是合适的查询模板。本示例使用 SPARQL 约束说明类 parent 的每个实例必须至少年满 18 岁：
- 
+```
 ex:Parent
             一个 rdfs:Class ；
             rdfs:label "Parent" ；
@@ -45,8 +45,9 @@ ex:Parent
                                                             FILTER (?age < 18) .
                                                 }"""
                         ] .
+```
 将其直接转换为 SHACL-SPARQL 将如下所示：
- 
+``` 
 ex:Parent
             a rdfs:Class, sh:NodeShape ；
             rdfs:label "Parent" ；
@@ -61,13 +62,14 @@ ex:Parent
                                                             FILTER (?age < 18) .
                                                 }"""
                         ] .
+```
 除了使用不同的属性外，从 SPIN 到 SHACL 的转换非常简单。需要注意的是，SHACL 建议在执行查询时预先绑定的变量使用 $ 而不是 ?，比如 $this 就是当前已验证的实例。
  
 SHACL 的设计吸取了 SPIN 的经验教训。例如，SPIN 需要使用相当笨拙的 CONSTRUCT 查询来产生比简单的真/假响应更多的响应，而 SHACL 则使用更简单的 SELECT 查询，这些查询可能会返回额外的变量，然后使用 sh:message 获取这些变量来生成消息。对于 SPIN CONSTRUCT 会产生额外三元组的情况，SHACL 的高级功能包括所谓的注释属性（Annotation Properties）。
  
 # 高级词汇中的限制条件
 由于并非每个人都想用 SPARQL 表达约束，SPIN 提供了一种称为模板（Templates）的工具，可用于将基于 SPARQL 的逻辑封装为可参数化的构建模块。作为一个常用的例子，SPIN 标准库包含模板 spl:Attribute，可在下面的示例中使用：
- 
+``` 
 ex:Person
             a rdfs:Class ；
             spin:约束 [
@@ -76,8 +78,9 @@ ex:Person
                         spl:maxCount 1 ；
                         spl:valueType xsd:date ；
             ] .
+```
 SHACL 使用几乎相同的语法，只是属性不同而已：
- 
+``` 
 ex:Person
             a rdfs:Class, sh:NodeShape ；
             sh:property [
@@ -85,13 +88,14 @@ ex:Person
                         sh:maxCount 1 ；
                         sh:datatype xsd:date ；
             ] .
+```
 在这两种语言中，诸如 spl:maxCount 和 sh:maxCount 这样的高级词汇都是由实现可执行语义的 SPARQL 查询支持的。这意味着，在这两种语言中，约束词汇都是自描述的，因此具有一致的可扩展性。在 SHACL 中，与 SPIN 模板相对应的是约束组件（Constraint Components）。约束组件更灵活一些，因为它可以将多种约束类型（如 sh:minCount 和 sh:minLength 混合到同一形状定义中，而 SPIN 模板总是需要新实例和多个 spin:constraint 三元组。
  
 在约束（和规则）的应用目标方面，SHACL 提供了更大的灵活性。SPIN 仅限于类，而 SHACL 的形状既可应用于类，也可应用于通过其他方式派生的节点集。请参阅 SHACL 中的各种目标机制，包括高级功能文档中的自定义目标。但请注意，除非您在形状定义中使用了明确的 sh:targetClass 三元组，并希望将其应用到一个类，否则该类也需要是 sh:NodeShape 的实例。提示：你可以通过在形状图中添加一个 rdfs:Class rdfs:subClassOf sh:NodeShape 三元组来声明每个类都是 sh:NodeShape 的实例。
  
 # SPARQL 中的推理规则
 基于 SPARQL CONSTRUCT 查询的 SPIN 推断规则也可以直接转换为 SHACL。下面的 SPIN 规则示例推断了一个人的祖父母：
- 
+``` 
 ex:Person
             a rdfs:Class ；
             rdfs:label "Person" ；
@@ -107,8 +111,9 @@ ex:Person
                                                             ?grandParent ex:child ?parent .
                                                 }"""
                         ] .
+```
 SHACL 高级功能文档定义了 SPARQL 规则的语法：
- 
+```
 ex:Person
             a rdfs:Class, sh:NodeShape ；
             rdfs:label "Person" ；
@@ -125,6 +130,7 @@ ex:Person
                                                             ?grandParent ex:child ?parent .
                                                 }"""
                         ] .
+```
 SHACL 规则提供了更大的灵活性，因为它们可以与基于形状的前提条件相结合，参见 sh:condition。与约束一样，SHACL 规则也有更强大的目标机制，而不局限于 SPIN 这样的类。
  
 请注意，当前版本的 SHACL 高级功能文档只定义了如何对规则进行单次迭代。这样做主要是考虑到工作组的时间限制，避免出现无限循环等潜在的复杂情况。希望本规范的未来版本能以更灵活的方式弥补这一缺陷。如果需要相互依赖的规则，一种解决方案是使用 sh:order 将它们排序。或者，假设大多数实现都会做显而易见的事情，将迭代作为一个选项来实现。
@@ -133,14 +139,15 @@ SHACL 规则提供了更大的灵活性，因为它们可以与基于形状的�
 spin:rule 的值也可以是 SPIN 模板的实例，这样就可以使用比 SPARQL 查询更高级的词汇来定义规则。SPINMap 框架就是一个很好的例子，它能让用户使用图形符号定义类之间的映射。每次转换都会成为 SPIN 规则，并可使用函数调用来即时修改数据，例如将 xsd:string 字面量转换为 xsd:date 字面量。
  
 SHACL 没有完全相同的机制，但可以说是更好的机制： SHACL 节点表达式（高级功能）。这种语法具有与 SPARQL 类似的表达能力，但又不像 SPARQL。节点表达式形成评估链，其中一个表达式的输出被用作下一个表达式的输入。例如，上述 "年龄小于 18 岁 "查询的等价节点表达式为
- 
+```
             [
                         shf:lessThan ( [ sh:path my:age ] 18 )
             ]
+```
 这意味着 SHACL 引擎将首先获取 my:age 的值，然后将其作为第一个参数应用于名为 shf:lessThan 的函数。在上面的示例中，shf:lessThan 被假定为一个通用的 SHACL 函数（用 SPARQL、JavaScript 或其他目标语言实现），将 < 运算符抽象为一个可重复使用的构件。
  
 这种语法特别设计用于表示数据转换任务的规则，并适合映射图等可视化编辑工具。节点表达式可用于 SHACL 三重规则的主语、谓语或宾语位置。下面的示例是对上文 "祖父母 "示例的重写，但使用的是三重规则：
- 
+```
 ex:Person
             a rdfs:Class, sh:NodeShape ；
             rdfs:label "Person" ；
@@ -156,13 +163,14 @@ ex:Person
                                                 sh:path [ sh:inversePath ex:child ] ；
                                     ] ;
                         ] .
+```
 上述规则将为 ex:Person 的任何实例推断 ex:grandParent 的值。第一步，它将 ex:child 的值（反向）匹配到 person。第二步，它将第一步的输出作为以 ex:child 为谓词的三重匹配的主语（同样是反向），然后返回节点流，这些节点将成为以原始 person 为主语、以 ex:grandParent 为谓词的三重匹配的对象。节点表达式框架非常强大，它是基于 SPIN 和 SPINMap 多年的经验而开发的。但请注意，节点表达式不像 SPARQL 那样有变量的概念，因此在某些情况下需要与基于 SPARQL 的 SHACL 规则相结合。
  
 # 用户定义（SPARQL）函数
 SPIN 函数将 SPARQL 代码片段封装成一个可重复使用的构件，这样它就可以像 SPARQL FILTER 和 BIND 表达式中的其他 SPARQL 函数一样被调用。事实证明，这一框架对日常工作极为重要，因为它使查询更易于维护，减少了冗余。
  
 下面的示例定义了一个新的 SPIN 函数 ex:cardinality，用于获取给定主题中给定谓词的值的数量：
- 
+```
 ex:cardinality
             a spin:Function ；
             rdfs:subClassOf spin:Functions ；
@@ -187,8 +195,9 @@ ex:cardinality
                                                 ?arg1 ?arg2 ?object .
                                     }"""
             ] .
+```
 在高级功能文档中，SHACL-SPARQL 包含一个几乎相同的功能。上面的示例将变成
- 
+```
 ex:cardinality
             a sh:SPARQLFunction ；
             rdfs:subClassOf spin:Functions ；
@@ -211,6 +220,7 @@ sh:select """
                         WHERE {
                                     $arg1 $arg2 ?object .
                         }""" .
+```
 # 神奇属性
 SPIN 包含 SPIN 函数框架的一个概括，用于函数需要返回多个值（行）或多个变量（列）的情况。这些所谓的神奇属性依赖于许多 SPARQL 实现所支持的一种功能，而这种功能并不是 SPARQL 官方标准的一部分，即处理 SPARQL WHERE 子句中某些谓词的能力，以便在查询执行时计算它们的值。
  
@@ -227,14 +237,15 @@ SPINx 框架激发了一个全新的规范--SHACL JavaScript 扩展，该规范�
  
 # SPARQL 查询的 RDF 语法
 SPIN 包含两种用 RDF 表示 SPARQL 查询的方法。最全面的变体是将 SPARQL 查询的结构分解为单个语法树元素，作为一种深度 RDF 结构。例如，SPARQL 查询
- 
+```
             # 必须至少年满 18 岁
             ASK WHERE {
                         ?this my:age ?age .
                         FILTER (?age < 18) .
             }
+```
 可以用 SPIN RDF 语法表示为
- 
+``` 
             [ a sp:Ask ；
                         rdfs:comment "must be at least 18 years old" ；
                         sp:where (
@@ -250,8 +261,9 @@ SPIN 包含两种用 RDF 表示 SPARQL 查询的方法。最全面的变体是�
                                                 ]
                                     ])
             ]
+```
 这种语法的显著优点是，查询结构本身成为一种数据结构，可以通过编程进行查询或生成。这种语法的明显缺点是很难为人类读取或输入文本 RDF 文件。因此，SPIN 提供了一种基于文本字符串的更简单的变体：
- 
+```
             [ a sp:Ask ；
                         sp:text """
                                     # 必须年满 18 岁
@@ -260,8 +272,9 @@ SPIN 包含两种用 RDF 表示 SPARQL 查询的方法。最全面的变体是�
                                                 FILTER (?age < 18) .
                                     }"""
             ]
+```
 与之对应的 SHACL 将如下所示：
- 
+```
             [
                         sh:ask """
                                     # 必须年满 18 岁
@@ -271,6 +284,7 @@ SPIN 包含两种用 RDF 表示 SPARQL 查询的方法。最全面的变体是�
                                     }""" ;
                         sh:prefixes my: ；
             ]
+```
 SHACL 清除了 SPIN 使用的与命名空间前缀有关的相当模糊的黑客行为。使用 sp:text 时的假设是，查询只能在它们所定义的图中进行解析，而所需的前缀声明实际上并不是 RDF 图标准的一部分（尽管大多数实现都会维护它们）。相反，SHACL 引入了前缀管理词汇，这对形状以外的其他用例也可能有用。
  
 SHACL 并不支持像 SPIN 这样的深度结构化 SPARQL RDF 语法，这仅仅是因为在一个包括许多对 SPARQL 功能整体并不热衷的成员的工作组中，定义其所有细节和测试用例等过于繁琐和耗时。W3C 的政治要求各方做出妥协。减少功能也可以降低实施者的成本。
