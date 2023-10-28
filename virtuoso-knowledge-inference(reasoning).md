@@ -6,7 +6,7 @@ https://virtuoso.openlinksw.com/
 
 ## tutorials
 
-* [Tutorial Demonstrating Reasoning via SPARQL](https://https://vos.openlinksw.com/owiki/wiki/VOS/VirtSPARQLReasoningTutorial)
+* [Tutorial Demonstrating Reasoning via SPARQL](https://vos.openlinksw.com/owiki/wiki/VOS/VirtSPARQLReasoningTutorial)
 
 * 16.14.Inference Rules & Reasoning [16.14.Inference Rules & Reasoning](https://docs.openlinksw.com/virtuoso/rdfsparqlrule/)
 
