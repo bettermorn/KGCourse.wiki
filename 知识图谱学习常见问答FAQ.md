@@ -105,7 +105,6 @@ SCHLICHTKRULL M, KIPF T N, BLOEM P, Van Den Berg R, TITOV I, WELLING M. Modeling
 12. [CogKR Cognitive Knowledge Graph Reasoning for One-shot Relational Learning](https://paperswithcode.com/paper/cognitive-knowledge-graph-reasoning-for-one)
 13. [Learning Attention-based Embeddings for Relation Prediction in Knowledge Graphs](https://paperswithcode.com/paper/learning-attention-based-embeddings-for)
 14. [Probabilistic Logic Graph Attention Networks for Reasoning by Vardhan](https://dl.acm.org/doi/fullHtml/10.1145/3366424.3391265)
-15. [A Survey on Graph Neural Networks for Knowledge Graph Completion](https://arxiv.org/pdf/2007.12374.pdf)
 >* code? 
 >* pGAT：在提出的模型中，使用变分EM算法优化了由马尔可夫逻辑网络（MLN）定义的所有可能的三元组的联合分布，这有助于有效地结合一阶逻辑和图注意力网络。
 来自论文：“我们通过变分EM算法将Markov逻辑网络和图注意力神经网络相结合，从而充分利用了两者的优势。 在E步骤中，我们使用图注意力神经网络嵌入来推断未观察到的三元组。 在M步骤中，基于观察到的三元组和从上述嵌入获得的推断三元组来更新马尔可夫逻辑网络的规则的权重。 我们提出的概率图注意力网络（pGAT）在用于链接预测的FB15K-237 [8]和WN18RR [23]数据集上，在当前最先进的基准上产生竞争性结果。 我们的贡献在于提出pGAT，并为将来的研究建立可比较的牢固基准。”
@@ -117,7 +116,7 @@ http://alchemy.cs.washington.edu/。【李宏毅】Structure Learning and Markov
 16. [R-GCN:Modeling Relational Data with Graph Convolutional Networks](https://paperswithcode.com/paper/modeling-relational-data-with-graph)
 >* 两层的聚合操作：先对同种关系的邻居进行单独聚合，对于每一种关系，也同时考虑了关系的正反方向，同时对于自身加入了自连接的关系，在将上述所有不同关系的邻居进行聚合之后，再进行一次总的聚合。一个典型的多关系图数据–知识图谱往往包含着大量的关系。为避免单层RGCN需要学习的参数量过大，不为每一种关系都设计一组权重，由于不同关系的节点数量是不一样的，对于一些不常见的关系而言，其权重参数对应的学习数据非常少，会导致过拟合。为了避免上述情况发生，RGCN提出了对Wr进行基分解（basic decomposition）的方案，共享的优化参数可以有效防止非常见关系数据上过拟合现象的出现。
 17. [图神经网络的推理能力与四类推理任务的解决算法的对齐分析：What Can Neural Networks Reason About?](https://paperswithcode.com/paper/what-can-neural-networks-reason-about)
-18.
+18.  [知识补全A Survey on Graph Neural Networks for Knowledge Graph Completion](https://arxiv.org/pdf/2007.12374.pdf)
 19.
 20. [知识推理代码实现](https://github.com/zjunlp/kg-course/tree/master/SampleCodes/reasoning)
 > * 注意：运行时 tensorflow < 2.0.0
