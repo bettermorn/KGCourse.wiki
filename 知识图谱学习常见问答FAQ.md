@@ -105,6 +105,7 @@ SCHLICHTKRULL M, KIPF T N, BLOEM P, Van Den Berg R, TITOV I, WELLING M. Modeling
 12. [CogKR Cognitive Knowledge Graph Reasoning for One-shot Relational Learning](https://paperswithcode.com/paper/cognitive-knowledge-graph-reasoning-for-one)
 13. [Learning Attention-based Embeddings for Relation Prediction in Knowledge Graphs](https://paperswithcode.com/paper/learning-attention-based-embeddings-for)
 14. [Probabilistic Logic Graph Attention Networks for Reasoning by Vardhan](https://dl.acm.org/doi/fullHtml/10.1145/3366424.3391265)
+15. [A Survey on Graph Neural Networks for Knowledge Graph Completion](https://arxiv.org/pdf/2007.12374.pdf)
 >* code? 
 >* pGAT：在提出的模型中，使用变分EM算法优化了由马尔可夫逻辑网络（MLN）定义的所有可能的三元组的联合分布，这有助于有效地结合一阶逻辑和图注意力网络。
 来自论文：“我们通过变分EM算法将Markov逻辑网络和图注意力神经网络相结合，从而充分利用了两者的优势。 在E步骤中，我们使用图注意力神经网络嵌入来推断未观察到的三元组。 在M步骤中，基于观察到的三元组和从上述嵌入获得的推断三元组来更新马尔可夫逻辑网络的规则的权重。 我们提出的概率图注意力网络（pGAT）在用于链接预测的FB15K-237 [8]和WN18RR [23]数据集上，在当前最先进的基准上产生竞争性结果。 我们的贡献在于提出pGAT，并为将来的研究建立可比较的牢固基准。”
