@@ -118,6 +118,26 @@ OneKE是由蚂蚁集团和浙江大学联合研发的大模型知识抽取框架
 ### [大型语言模型的易用指令处理框架 https://github.com/zjunlp/EasyInstruct](https://www.teambition.com/project/667fd1efa88341cb56ded9e3/posts/post/66a2f144c8176785f5ed1d12)。
 注：使用此框架需要  openai_api_key
 
+## GraphRAG
+
+https://github.com/microsoft/graphrag
+
+GraphRAG 使用一个大型语言模型（LLM）来自动从任何文本文档集合中提取丰富的知识图谱。这种基于图的数据索引最令人兴奋的特性之一是它能够在用户查询之前报告数据的语义结构。它通过以分层方式检测“社区”中密集连接的节点来实现这一点，从高级主题到低级主题在多个层次上对图进行分割，如图 1 所示。使用 LLM 总结每个这些社区，创建了数据的分层摘要，提供了一个数据集概览，无需事先知道要提出什么问题。每个社区都作为一个社区摘要的基础，描述其实体及其关系。
+
+[重磅 - 微软官宣正式在GitHub开源GraphRAG](https://mp.weixin.qq.com/s?__biz=MzI3ODE5Mzc1Ng==&mid=2247488990&idx=1&sn=2639861fe2ec1bb0b8ec3c979b63a7dc&chksm=eb5be6eddc2c6ffbc900afb197bce41fc495658b9508248025dd72ff6af590a94dd61c2f265b&scene=21#wechat_redirect)
+Original KGGPT 知识图谱科技 2024年07月03日 07:28 北京
+https://github.com/Azure-Samples/graphrag-accelerator/在 Azure 上托管，提供了一个易于使用的 API 体验，可以无需编码地在几次点击之内部署。
+
+
+从知识图谱到 GraphRAG：探索属性图的构建和复杂的数据检索实践 Original Divyanshu Dixit SPG知识图谱 2024年07月31日 19:05 浙江
+作者介绍：Divyanshu Dixit，Divisin.ai 联合创始人
+原文链接：https://div.beehiiv.com/p/knowledge-graphs-graphrag-advanced-intelligent-data-retrieval
+详细内容：
+https://mp.weixin.qq.com/s/_2J4VGA1CMr8ZfTHrlgUgg
+教程：
+https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/cookbooks/GraphRAG_v1.ipynb
 
 # 其他
 肖仰华 学术前沿杂志 2024年07月18日 [肖仰华｜人工智能大模型发展的新形势及其省思](https://mp.weixin.qq.com/s/ONvqZ1x8Env_02EH-bivqw)
+
+
