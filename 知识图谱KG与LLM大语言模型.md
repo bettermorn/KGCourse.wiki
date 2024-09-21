@@ -128,6 +128,7 @@ GraphRAG 使用一个大型语言模型（LLM）来自动从任何文本文档�
 Original KGGPT 知识图谱科技 2024年07月03日 07:28 北京
 https://github.com/Azure-Samples/graphrag-accelerator/在 Azure 上托管，提供了一个易于使用的 API 体验，可以无需编码地在几次点击之内部署。
 
+* 参考代码：https://github.com/NanGePlus/GraphragTest 说明：此代码只需准备文本raw data和大语言模型，可实现本地和全局检索。从2万字西游记文本中建立知识索引，可实现本地和全局检索，产生用Neo4j可视化的知识图谱
 
 从知识图谱到 GraphRAG：探索属性图的构建和复杂的数据检索实践 Original Divyanshu Dixit SPG知识图谱 2024年07月31日 19:05 浙江
 作者介绍：Divyanshu Dixit，Divisin.ai 联合创始人
