@@ -141,4 +141,7 @@ https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/cookbooks/
 # 其他
 肖仰华 学术前沿杂志 2024年07月18日 [肖仰华｜人工智能大模型发展的新形势及其省思](https://mp.weixin.qq.com/s/ONvqZ1x8Env_02EH-bivqw)
 
+# Modular RAG
+* 论文 Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks
+* 案例 资管领域大模型应用案例 | 万家基金基于Modular RAG技术范式的知识库系统
 
