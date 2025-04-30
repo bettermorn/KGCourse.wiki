@@ -1,4 +1,4 @@
-可参考 [【学习资源】知识图谱与大语言模型融合] (https://mpbeta.csdn.net/mp_blog/creation/editor/147597485)
+可参考 [【学习资源】知识图谱与大语言模型融合](https://blog.csdn.net/carrottwo/article/details/147597485)
 
 # 模型库获取
 https://modelscope.cn/models
@@ -8,6 +8,7 @@ git lfs install
 # 论文综述
 ## [大型语言模型与知识图谱：机遇与挑战](https://www.zhuanzhi.ai/vip/a5161119cf42421e3f6757d2d29384a1) 
 https://arxiv.org/pdf/2308.06374  中文简介参考 https://www.zhuanzhi.ai/vip/a5161119cf42421e3f6757d2d29384a1
+重要内容包括
 4.1. LLMs 用于KGs：知识提取和规范化 
 4.1.1 Entity Resolution and Matching 
 4.1.2 Knowledge Extraction from Tabular Data 
@@ -28,41 +29,22 @@ https://arxiv.org/pdf/2308.06374  中文简介参考 https://www.zhuanzhi.ai/vip
 4.5.2 Digital Build Environment 
 4.5.3 Digital Healthcare 
 4.5.4 Domain Specific Content Search 
-
-
-
 4.1. LLMs 用于 KGs：知识提取和规范化 
-
 4.1.1 实体解析和匹配 
-
 4.1.2 从表格数据中提取知识 
-
 4.1.3 从文本中提取知识 
-
 4.2 用于KG的LLMs：知识图谱构建 
-
 4.2.1 链接预测 
-
 4.2.2 面向KM的 LLMs：从 LLMs 中提取三重知识 
-
 4.3 KG 的 LLMs： 本体模式构建 
-
 4.3.1 从KGs中挖掘约束和规则 
-
 4.3.2 本体细化 
-
 4.3.3 本体对齐 
-
 4.4 KGs for LLMs： 训练和访问 LLM 
-
 4.4.1 用于（预）训练语言模型的知识库 
-
 4.4.2 用于构建提示的 KGs 
-
 4.4.3 检索增强方法 
-
-应用
-
+4.5应用
 4.5.1 常识性知识 
 4.5.2 数字化建设环境 
 4.5.3 数字医疗 
@@ -72,7 +54,17 @@ https://mp.weixin.qq.com/s/HMCMyT0FKV5fGo4NRKSa5g 机器之心 2023年07月03日
 1）KG 增强型 LLMs，在 LLMs 的预训练和推理阶段纳入 KG，或用于增强对 LLMs 所学知识的理解；
 2）LLM 增强型 KG、
 3) LLMs + KGs 协同：LLMs 和 KGs 发挥同等作用，并以互惠互利的方式增强 LLMs 和 KGs，以实现由数据和知识驱动的双向推理。
-# [图模互补：知识图谱与大模型融合综述_黄勃.pdf](https://www.teambition.com/project/667fd1efa88341cb56ded9e3/works/66a9ac8dd1e5fef683ce2f85/work/66aa099a37523049334474e8)
+## [图模互补：知识图谱与大模型融合综述_黄勃.pdf]
+(https://www.teambition.com/project/667fd1efa88341cb56ded9e3/works/66a9ac8dd1e5fef683ce2f85/work/66aa099a37523049334474e8)
+## 大语言模型增强的知识图谱问答研究进展综述
+大语言模型增强的知识图谱问答研究进展综述 2024年9月29日 冯拓宇，李伟平，郭庆浪，王刚亮，张雨松，乔子剑．大语言模型增强的知识图谱问答研究进展综述[J/OL]．计算机科学与探索.
+
+https://link.cnki.net/urlid/11.5602.TP.20240929.1255.004
+
+## 
+
+##
+
 
 # 实践案例
 ##《知识图谱与大模型融合实践研究报告》
