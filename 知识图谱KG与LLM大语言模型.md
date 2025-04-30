@@ -1,4 +1,4 @@
-可参考 [【学习资源】知识图谱与大语言模型融合](https://blog.csdn.net/carrottwo/article/details/147597485)
+可参考 [【学习资源】知识图谱与大语言模型融合](https://blog.csdn.net/carrottwo/article/details/147597485)，这里内容会持续更新。
 
 # 模型库获取
 https://modelscope.cn/models
@@ -54,16 +54,25 @@ https://mp.weixin.qq.com/s/HMCMyT0FKV5fGo4NRKSa5g 机器之心 2023年07月03日
 1）KG 增强型 LLMs，在 LLMs 的预训练和推理阶段纳入 KG，或用于增强对 LLMs 所学知识的理解；
 2）LLM 增强型 KG、
 3) LLMs + KGs 协同：LLMs 和 KGs 发挥同等作用，并以互惠互利的方式增强 LLMs 和 KGs，以实现由数据和知识驱动的双向推理。
-## [图模互补：知识图谱与大模型融合综述_黄勃.pdf]
+## 图模互补：知识图谱与大模型融合综述_黄勃
+[图模互补：知识图谱与大模型融合综述_黄勃.pdf]
 (https://www.teambition.com/project/667fd1efa88341cb56ded9e3/works/66a9ac8dd1e5fef683ce2f85/work/66aa099a37523049334474e8)
+黄勃，吴申奥，王文广，杨勇，刘进，张振华，陈南希，杨洪山．图模互补：知识图谱与大模型融合综述[J/OL]．武汉大学学报(理学版).https://doi.org/10.14188/j.1671-8836.2024.004
 ## 大语言模型增强的知识图谱问答研究进展综述
-大语言模型增强的知识图谱问答研究进展综述 2024年9月29日 冯拓宇，李伟平，郭庆浪，王刚亮，张雨松，乔子剑．大语言模型增强的知识图谱问答研究进展综述[J/OL]．计算机科学与探索.
+[大语言模型增强的知识图谱问答研究进展综述](https://www.zhuanzhi.ai/vip/f0e4ec30c6a9d5eb03ef386e4d34386a) 2024年9月29日 冯拓宇，李伟平，郭庆浪，王刚亮，张雨松，乔子剑．大语言模型增强的知识图谱问答研究进展综述[J/OL]．计算机科学与探索.https://link.cnki.net/urlid/11.5602.TP.20240929.1255.004
+## 基于大语言模型的时序知识图谱推理模型蒸馏方法
+基于时序知识图谱的推理， 是提升智能决策效率推理未来态势的技术基础。传统推理模型面临着模型参数规模大、 计算硬件需求高等问题， 难以满足低性能、 低功耗分布式设备的实时推理决策要求。传统模型压缩方法忽略了时序特征。提出一种应用于时序知识图谱推理模型的蒸馏方法， 构建基于大语言模型的蒸馏框架， 融合海量公开知识和特定时序知识， 模型训练。在公开数据集上展开的实验表明该方法优于国际同类方法。司悦航， 成清， 黄金才， 等 . 基于大语言模型的时序知识图谱推理模型蒸馏方法 [J]. 指挥与控制学报， 2024， 10 （ 6 ）：712-719
 
-https://link.cnki.net/urlid/11.5602.TP.20240929.1255.004
+## 肖仰华｜人工智能大模型发展的新形势及其省思
+肖仰华 学术前沿杂志 2024年07月18日 [肖仰华｜人工智能大模型发展的新形势及其省思](https://mp.weixin.qq.com/s/ONvqZ1x8Env_02EH-bivqw)
 
-## 
+## EMNLP2024｜从知识图谱中习得大语言模型的规划能力
+论文链接 https://arxiv.org/pdf/2406.14282
+代码链接：https://github.com/zjukg/LPKG
+中文介绍可查看 https://www.zhuanzhi.ai/vip/d53c25d9e27dc49a4e145906f35c6941
 
-##
+## 大型语言模型与知识图谱协同研究综述：两大技术优势互补
+大型语言模型与知识图谱协同研究综述：两大技术优势互补 https://mp.weixin.qq.com/s/HMCMyT0FKV5fGo4NRKSa5g 机器之心 2023年07月03日 13:00 包含以下几种方式 1）KG 增强型 LLMs，在 LLMs 的预训练和推理阶段纳入 KG，或用于增强对 LLMs 所学知识的理解； 2）LLM 增强型 KG、 3) LLMs + KGs 协同：LLMs 和 KGs 发挥同等作用，并以互惠互利的方式增强 LLMs 和 KGs，以实现由数据和知识驱动的双向推理。
 
 
 # 实践案例
@@ -107,7 +116,8 @@ https://mp.weixin.qq.com/s/5oQHqiow79g90hjEuGbyvw
 
 将Instruction-based KGC制定为一种遵循指令的自回归生成任务。模型首先需要理解指令识别其意图，然后根据指令内容，模型会基于输入的文本抽取相应的三元组并以指定的格式输出。本文的 instruction 格式采纳了类JSON字符串的结构，实质上是一种字典型字符串。它由以下三个字段构成： (1) 'instruction'，即任务描述，以自然语言指定模型扮演的角色以及需要完成的任务； (2) 'schema'，这是一份需提取的标签列表，明确指出了待抽取信息的关键字段，反应用户的需求，是动态可变的； (3) 'input'，指的是用于信息抽取的源文本。
 
-### 用OneKE预测结果 612ie专用模型 https://github.com/zjunlp/DeepKE/blob/main/example/llm/InstructKGC/README_CN.md#612ie%E4%B8%93%E7%94%A8%E6%A8%A1%E5%9E%8B，输入和输出数据查看 https://github.com/bettermorn/KGCourse/tree/master/Lab/LLM/OneKE
+### 用OneKE预测结果 612ie专用模型 *https://github.com/zjunlp/DeepKE/blob/main/example/llm/InstructKGC/README_CN.md#612ie%E4%B8%93%E7%94%A8%E6%A8%A1%E5%9E%8B，
+输入和输出数据查看 https://github.com/bettermorn/KGCourse/tree/master/Lab/LLM/OneKE
 OneKE是由蚂蚁集团和浙江大学联合研发的大模型知识抽取框架，具备中英文双语、多领域多任务的泛化知识抽取能力，并提供了完善的工具链支持。OneKE以开源形式贡献给OpenKG开放知识图谱社区。https://modelscope.cn/models/ZJUNLP/OneKE
 ### [大型语言模型的易用指令处理框架 https://github.com/zjunlp/EasyInstruct](https://www.teambition.com/project/667fd1efa88341cb56ded9e3/posts/post/66a2f144c8176785f5ed1d12)。
 注：使用此框架需要  openai_api_key
@@ -132,8 +142,7 @@ https://mp.weixin.qq.com/s/_2J4VGA1CMr8ZfTHrlgUgg
 教程：
 https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/cookbooks/GraphRAG_v1.ipynb
 
-# 其他
-肖仰华 学术前沿杂志 2024年07月18日 [肖仰华｜人工智能大模型发展的新形势及其省思](https://mp.weixin.qq.com/s/ONvqZ1x8Env_02EH-bivqw)
+
 
 # Modular RAG
 * 论文 Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks
