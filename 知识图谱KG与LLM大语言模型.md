@@ -1,3 +1,5 @@
+可参考 [【学习资源】知识图谱与大语言模型融合] (https://mpbeta.csdn.net/mp_blog/creation/editor/147597485)
+
 # 模型库获取
 https://modelscope.cn/models
 注 下载模型需运行
