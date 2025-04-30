@@ -1,4 +1,4 @@
-可参考 [【学习资源】知识图谱与大语言模型融合](https://blog.csdn.net/carrottwo/article/details/147597485)，这里内容会持续更新。
+可参考 [【学习资源】知识图谱与大语言模型融合](https://blog.csdn.net/carrottwo/article/details/147597485)，wiki内容会持续更新。
 
 # 模型库获取
 https://modelscope.cn/models
@@ -115,7 +115,8 @@ https://mp.weixin.qq.com/s/5oQHqiow79g90hjEuGbyvw
 ### 用OneKE预测结果 612ie专用模型 https://github.com/zjunlp/DeepKE/blob/main/example/llm/InstructKGC/README_CN.md#612ie%E4%B8%93%E7%94%A8%E6%A8%A1%E5%9E%8B，
 输入和输出数据查看 https://github.com/bettermorn/KGCourse/tree/master/Lab/LLM/OneKE
 OneKE是由蚂蚁集团和浙江大学联合研发的大模型知识抽取框架，具备中英文双语、多领域多任务的泛化知识抽取能力，并提供了完善的工具链支持。OneKE以开源形式贡献给OpenKG开放知识图谱社区。https://modelscope.cn/models/ZJUNLP/OneKE
-### [大型语言模型的易用指令处理框架 https://github.com/zjunlp/EasyInstruct]。
+### 大型语言模型的易用指令处理框架 
+https://github.com/zjunlp/EasyInstruct
 注：使用此框架需要  openai_api_key
 
 ## GraphRAG
@@ -130,7 +131,8 @@ https://github.com/Azure-Samples/graphrag-accelerator/在 Azure 上托管，提�
 
 * 参考代码：https://github.com/NanGePlus/GraphragTest 说明：此代码只需准备文本raw data和大语言模型，可实现本地和全局检索。从2万字西游记文本中建立知识索引，可实现本地和全局检索，产生用Neo4j可视化的知识图谱
 
-从知识图谱到 GraphRAG：探索属性图的构建和复杂的数据检索实践 Original Divyanshu Dixit SPG知识图谱 2024年07月31日 19:05 浙江
+#### 从知识图谱到 GraphRAG：探索属性图的构建和复杂的数据检索实践 
+Original Divyanshu Dixit SPG知识图谱 2024年07月31日 19:05 浙江
 作者介绍：Divyanshu Dixit，Divisin.ai 联合创始人
 原文链接：https://div.beehiiv.com/p/knowledge-graphs-graphrag-advanced-intelligent-data-retrieval
 详细内容：
@@ -138,9 +140,9 @@ https://mp.weixin.qq.com/s/_2J4VGA1CMr8ZfTHrlgUgg
 教程：
 https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/cookbooks/GraphRAG_v1.ipynb
 
+### Modular RAG
+* 论文 Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks https://arxiv.org/pdf/2407.21059
+* 案例 资管领域大模型应用案例 | 万家基金基于Modular RAG技术范式的知识库系统 https://mp.weixin.qq.com/s/F-Y80IoTkmvmtw0kIS1mYw
 
-
-# Modular RAG
-* 论文 Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks
-* 案例 资管领域大模型应用案例 | 万家基金基于Modular RAG技术范式的知识库系统
-
+# 其他参考文章
+[大模型研发核心：数据工程、自动化评估及与知识图谱的结合 - 专知VIP](https://www.zhuanzhi.ai/vip/fad9d8111b1897e6cff3b9c02e905ea7)
