@@ -72,8 +72,6 @@ https://mp.weixin.qq.com/s/HMCMyT0FKV5fGo4NRKSa5g 机器之心 2023年07月03日
 中文介绍可查看 https://www.zhuanzhi.ai/vip/d53c25d9e27dc49a4e145906f35c6941
 
 
-
-
 # 实践案例
 ##《知识图谱与大模型融合实践研究报告》
 2023年08月04日 12:05  中国电子技术标准化研究院发布
@@ -114,10 +112,10 @@ https://mp.weixin.qq.com/s/5oQHqiow79g90hjEuGbyvw
 
 将Instruction-based KGC制定为一种遵循指令的自回归生成任务。模型首先需要理解指令识别其意图，然后根据指令内容，模型会基于输入的文本抽取相应的三元组并以指定的格式输出。本文的 instruction 格式采纳了类JSON字符串的结构，实质上是一种字典型字符串。它由以下三个字段构成： (1) 'instruction'，即任务描述，以自然语言指定模型扮演的角色以及需要完成的任务； (2) 'schema'，这是一份需提取的标签列表，明确指出了待抽取信息的关键字段，反应用户的需求，是动态可变的； (3) 'input'，指的是用于信息抽取的源文本。
 
-### 用OneKE预测结果 612ie专用模型 *https://github.com/zjunlp/DeepKE/blob/main/example/llm/InstructKGC/README_CN.md#612ie%E4%B8%93%E7%94%A8%E6%A8%A1%E5%9E%8B，
+### 用OneKE预测结果 612ie专用模型 https://github.com/zjunlp/DeepKE/blob/main/example/llm/InstructKGC/README_CN.md#612ie%E4%B8%93%E7%94%A8%E6%A8%A1%E5%9E%8B，
 输入和输出数据查看 https://github.com/bettermorn/KGCourse/tree/master/Lab/LLM/OneKE
 OneKE是由蚂蚁集团和浙江大学联合研发的大模型知识抽取框架，具备中英文双语、多领域多任务的泛化知识抽取能力，并提供了完善的工具链支持。OneKE以开源形式贡献给OpenKG开放知识图谱社区。https://modelscope.cn/models/ZJUNLP/OneKE
-### [大型语言模型的易用指令处理框架 https://github.com/zjunlp/EasyInstruct](https://www.teambition.com/project/667fd1efa88341cb56ded9e3/posts/post/66a2f144c8176785f5ed1d12)。
+### [大型语言模型的易用指令处理框架 https://github.com/zjunlp/EasyInstruct]。
 注：使用此框架需要  openai_api_key
 
 ## GraphRAG
